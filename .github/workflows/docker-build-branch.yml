@@ -55,7 +55,7 @@ jobs:
             MAC_VERSION='#${{ github.event.number }}'
           outputs: type=docker,dest=/tmp/${{ env.REPO_NAME }}.tar
       - name: Upload artifact
-        uses: actions/upload-artifact@v3.1.1
+        uses: actions/upload-artifact@v3.2.2
         with:
           name: ${{ env.REPO_NAME }}
           path: /tmp/${{ env.REPO_NAME }}.tar

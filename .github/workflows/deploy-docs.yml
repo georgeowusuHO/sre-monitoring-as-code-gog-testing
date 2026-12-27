@@ -34,7 +34,7 @@ jobs:
           transparent: true
           output: source/images
       - name: Upload artifact
-        uses: actions/upload-artifact@v3.1.1
+        uses: actions/upload-artifact@v3.2.2
         with:
           name: images
           path: ./docs/source/images
